@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dashboard_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/welcomeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome"
+            android:textColor="#F3EFFF"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/roleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="#CDBBFF"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/dashboardInfoText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#D4DEEF"
+            android:textSize="17sp" />
+
+        <Button
+            android:id="@+id/scanStudentButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#CDBBFF"
+            android:text="Scan Student Barcode"
+            android:textColor="#21143D"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/guardManagementSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:text="Create Guard Account"
+                android:textColor="#F3EFFF"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/guardNameInput"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:backgroundTint="#A8B9D1"
+                android:hint="Guard full name"
+                android:inputType="textPersonName"
+                android:padding="12dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAB8CE" />
+
+            <EditText
+                android:id="@+id/guardPhoneInput"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#A8B9D1"
+                android:hint="Guard phone number"
+                android:inputType="phone"
+                android:padding="12dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAB8CE" />
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <EditText
+                    android:id="@+id/guardInitialPasswordInput"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A8B9D1"
+                    android:hint="Initial password (at least 10 characters)"
+                    android:inputType="textPassword"
+                    android:padding="12dp"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#AAB8CE" />
+
+                <ImageButton
+                    android:id="@+id/guardPasswordVisibilityButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Show password"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_visibility"
+                    android:tint="#CDBBFF" />
+
+            </LinearLayout>
+
+
+            <Button
+                android:id="@+id/createGuardButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#CDBBFF"
+                android:text="Create Guard"
+                android:textColor="#21143D"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/guardResultText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="#D4DEEF"
+                android:textSize="15sp" />
+            <Button
+                android:id="@+id/importStudentsButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#A8DADC"
+                android:text="Import Students (CSV)"
+                android:textColor="#172B3A"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#CDBBFF"
+            android:text="Logout"
+            android:textColor="#21143D"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

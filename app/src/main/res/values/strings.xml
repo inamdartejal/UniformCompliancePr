@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uniform Compliance</string>
+
+    <string name="app_description">
+        Barcode-Based Student Uniform Compliance Monitoring System
+    </string>
+
+    <string name="stage_one_status">
+        Stage 1 foundation created. Authentication, student lookup,
+        and barcode scanning will be added in the next stages.
+    </string>
+</resources>
